@@ -1,0 +1,15 @@
+{
+  "name": "Macro-Quant v2.0 글로벌 매크로·자산 대시보드",
+  "short_name": "Macro-Quant",
+  "start_url": ".",
+  "display": "standalone",
+  "background_color": "#0b1120",
+  "theme_color": "#0b1120",
+  "icons": [
+    {
+      "src": "data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 192 192'%3E%3Crect width='192' height='192' rx='40' fill='%230b1120'/%3E%3Cpath d='M34 134 L72 90 L102 108 L158 52' stroke='%2338bdf8' stroke-width='15' fill='none' stroke-linecap='round' stroke-linejoin='round'/%3E%3Ccircle cx='158' cy='52' r='13' fill='%2322c55e'/%3E%3C/svg%3E",
+      "sizes": "192x192",
+      "type": "image/svg+xml"
+    }
+  ]
+}
